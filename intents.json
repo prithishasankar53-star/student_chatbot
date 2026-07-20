@@ -1,0 +1,246 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "good morning", "good afternoon", "hey there",
+        "is anyone there", "hello bot", "hiya", "yo", "greetings", "good evening",
+        "hi bot", "can you help me", "hello there", "what's up", "hey campus bot",
+        "start chat", "help me out"
+      ],
+      "responses": [
+        "Hello! I am your Campus Assistance AI. How can I support your studies today?",
+        "Welcome! Ask me anything about attendance, fees, exams, grades, library, or campus services."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you later", "thanks bye", "that's all", "no thanks bye",
+        "see you", "catch you later", "i am done", "that will be all", "ok bye",
+        "gotta go", "end chat", "exit", "have a nice day"
+      ],
+      "responses": [
+        "Goodbye! Wish you great success in your academic journey.",
+        "Bye! Feel free to come back whenever you need campus assistance."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "that helped", "thanks a lot", "appreciate it",
+        "thank you so much", "great thanks", "thanks for the help", "much appreciated",
+        "cool thanks", "awesome thank you", "super helpful", "cheers"
+      ],
+      "responses": [
+        "You're very welcome! Always glad to help.",
+        "Anytime! Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "exam_schedule",
+      "patterns": [
+        "when is my next exam", "exam date for database", "tell me the exam timetable",
+        "when do exams start", "exam schedule", "what is the date of the semester exam",
+        "when is the final exam", "exam timetable release date", "when will exams be held",
+        "date sheet for exams", "when is the practical exam", "semester exam dates",
+        "exam schedule for this semester", "when does the internal exam start",
+        "exam hall ticket", "exam seating arrangement", "exam venue"
+      ],
+      "responses": [
+        "The end-semester examination schedule has been published! Check your personalized timetable below or log into the exam portal."
+      ]
+    },
+    {
+      "tag": "attendance_check",
+      "patterns": [
+        "what is my attendance", "am i eligible to sit for exam", "check my attendance percentage",
+        "how much attendance do i have", "attendance shortage", "minimum attendance required",
+        "is my attendance enough", "how many classes have i missed", "attendance status",
+        "will i be detained for low attendance", "how do i check my attendance",
+        "attendance requirement for exam eligibility", "show my subject wise attendance",
+        "attendance warning", "check attendance for CS101"
+      ],
+      "responses": [
+        "Here is your real-time attendance report. Remember that university guidelines require a minimum of 75% attendance to appear for final exams."
+      ]
+    },
+    {
+      "tag": "fee_status",
+      "patterns": [
+        "have i paid my fees", "fee due date", "how much fee do i owe",
+        "fee payment status", "last date to pay fees", "fee receipt",
+        "is my fee payment pending", "how to pay semester fee", "fee structure",
+        "late fee penalty", "download fee receipt", "fee installment dates",
+        "tuition fee balance", "pending fees report", "pay college fee online"
+      ],
+      "responses": [
+        "Here is your current fee status summary. Payments can be submitted via the Accounts Portal or net banking."
+      ]
+    },
+    {
+      "tag": "grades_gpa",
+      "patterns": [
+        "what is my gpa", "check my cgpa", "show my grades", "what grade did i get",
+        "academic report card", "my sgpa", "gpa score", "result summary",
+        "semester result", "how is my performance", "mark list", "transcript status"
+      ],
+      "responses": [
+        "Here is your current academic performance & GPA record from the Registrar office database."
+      ]
+    },
+    {
+      "tag": "library_info",
+      "patterns": [
+        "library timings", "how to renew a book", "library opening hours",
+        "how many books can i borrow", "library fine", "library rules",
+        "library working hours", "how to reserve a book online", "digital library access",
+        "library card renewal", "can i access ebooks", "library closing time",
+        "books borrowed by me", "my library dues", "overdue books"
+      ],
+      "responses": [
+        "The Central Campus Library operates from 08:00 AM to 08:00 PM on weekdays. Students can borrow up to 4 books for 14 days."
+      ]
+    },
+    {
+      "tag": "admission_info",
+      "patterns": [
+        "how to apply for admission", "admission eligibility", "documents required for admission",
+        "admission process", "last date for admission", "admission fee",
+        "eligibility criteria for btech", "entrance exam for admission", "admission form download",
+        "how to get admission in this college", "admission counseling dates", "cutoff marks"
+      ],
+      "responses": [
+        "Admissions for the upcoming academic year are conducted online. Candidates must fulfill the cutoff criteria and submit verified certificates."
+      ]
+    },
+    {
+      "tag": "faculty_contact",
+      "patterns": [
+        "how to contact my professor", "faculty email id", "hod contact details",
+        "who teaches data structures", "faculty office hours",
+        "professor contact number", "who is the head of department", "faculty cabin number",
+        "email address of my class teacher", "when is professor available", "class advisor name"
+      ],
+      "responses": [
+        "Faculty details and office hours are available on the Department Directory. You can reach out directly via official email or during consultation hours."
+      ]
+    },
+    {
+      "tag": "hostel_info",
+      "patterns": [
+        "hostel fee", "how to apply for hostel", "hostel rules", "hostel timings", "mess menu",
+        "hostel room allotment", "hostel curfew time", "is wifi available in hostel",
+        "hostel vacancy", "how to change hostel room", "mess fee payment", "warden contact"
+      ],
+      "responses": [
+        "Hostel accommodation is managed by Student Housing. Entry curfew is 9:30 PM for all campus residents."
+      ]
+    },
+    {
+      "tag": "course_info",
+      "patterns": [
+        "what subjects are in semester 3", "course syllabus", "credits for this course",
+        "elective subjects available", "syllabus for machine learning",
+        "what electives can i choose", "total credits required to graduate", "course curriculum details",
+        "subjects offered this semester", "syllabus copy download", "prerequisite for this course"
+      ],
+      "responses": [
+        "Curriculum details and syllabus downloads are hosted on the Academic Affairs portal under your department page."
+      ]
+    },
+    {
+      "tag": "scholarship_info",
+      "patterns": [
+        "how to apply for scholarship", "merit scholarship eligibility", "financial aid",
+        "fee concession", "scholarship last date", "government scholarship form",
+        "scholarship requirements", "am i eligible for scholarship", "stipend details"
+      ],
+      "responses": [
+        "Merit-cum-means scholarships are offered every semester. Submit your academic transcripts and income certificate to the Financial Aid cell."
+      ]
+    },
+    {
+      "tag": "placement_jobs",
+      "patterns": [
+        "campus placement drive", "top recruiters", "average package",
+        "placement cell contact", "internship opportunities", "how to register for placements",
+        "placement eligibility criteria", "highest package offered", "resume submission"
+      ],
+      "responses": [
+        "The Training & Placement Cell hosts over 120+ top tier recruiters annually. Pre-placement training starts in 6th semester."
+      ]
+    },
+    {
+      "tag": "wifi_helpdesk",
+      "patterns": [
+        "how to connect to campus wifi", "wifi password", "it helpdesk number",
+        "reset portal password", "student email login problem", "laptop MAC address registration",
+        "campus internet speed", "vpn access for students", "moodle login issue"
+      ],
+      "responses": [
+        "To connect to 'Campus-Secure-WiFi', use your Student ID and portal password. Contact IT Helpdesk at Ext: 4040 for login issues."
+      ]
+    },
+    {
+      "tag": "events_clubs",
+      "patterns": [
+        "college fest date", "cultural club join", "coding club registration",
+        "sports event schedule", "hackathon news", "student clubs list",
+        "annual day date", "technical symposium", "workshop registration"
+      ],
+      "responses": [
+        "Campus boasts 15+ active student clubs ranging from Robotics & Coding to Music & Dramatics. Check out Student Activity Center (SAC) notices!"
+      ]
+    },
+    {
+      "tag": "transcript_certificate",
+      "patterns": [
+        "how to apply for bona fide certificate", "provisional degree certificate",
+        "official transcript request", "character certificate", "duplicate grade sheet",
+        "certificate collection procedure", "degree verification"
+      ],
+      "responses": [
+        "Official certificates (Bonafide, Transcripts, Migration) can be requested through the Student Portal under 'Document Requests'."
+      ]
+    },
+    {
+      "tag": "canteen_mess",
+      "patterns": [
+        "canteen opening hours", "food court menu", "mess bill payment",
+        "is food hygienic", "canteen prices", "breakfast timings in mess"
+      ],
+      "responses": [
+        "The Central Food Court & Student Mess serve meals from 07:30 AM to 09:30 PM with daily hygienic quality checks."
+      ]
+    },
+    {
+      "tag": "holiday_calendar",
+      "patterns": [
+        "when is the next holiday", "academic calendar", "vacation dates",
+        "summer break start date", "is college open tomorrow", "public holidays list"
+      ],
+      "responses": [
+        "The Academic Calendar & Holiday Schedule can be viewed on the main University portal notice board."
+      ]
+    },
+    {
+      "tag": "student_profile",
+      "patterns": [
+        "who am i", "my student profile", "my account details", "my details",
+        "who is logged in", "show my info", "my advisor", "my department"
+      ],
+      "responses": [
+        "Here is your current student profile details retrieved from the active session."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite catch that. Could you rephrase your query or select from the quick topics below?",
+        "I couldn't match your query with confidence. You can ask about exams, attendance, fees, grades, library, or contact the Helpdesk."
+      ]
+    }
+  ]
+}
